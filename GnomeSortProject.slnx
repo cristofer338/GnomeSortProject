@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GnomeSort.Core/GnomeSort.Core.csproj" />
+  <Project Path="GnomeSort.ConsoleApp/GnomeSort.ConsoleApp.csproj" />
+  <Project Path="GnomeSort.WinForms/GnomeSort.WinForms.csproj" />
+</Solution>
